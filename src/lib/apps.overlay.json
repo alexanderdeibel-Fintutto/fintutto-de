@@ -1,0 +1,8 @@
+{
+  "standalone/bescheidboxer": { "branche": "legal-tech / sozialrecht", "status": "live", "order": 1 },
+  "cloud/financial-compass":  { "branche": "finanzen",                "status": "live", "order": 2 },
+  "world/artguide-portal":    { "branche": "museen / kultur",         "status": "live", "order": 3 },
+  "cloud/vermietify":         { "branche": "real estate",             "status": "live", "order": 4 },
+  "world/guide":              { "branche": "tourismus",               "status": "pilot","order": 5 },
+  "cloud/tax-calculator":     { "branche": "steuern",                 "status": "soon", "order": 6 }
+}

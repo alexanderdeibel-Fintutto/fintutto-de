@@ -1,0 +1,26 @@
+---
+import { buildRegistry } from "../lib/apps";
+
+const { featured, total, branchen } = buildRegistry();
+const remaining = total - featured.length;
+---
+<section id="apps">
+  <p class="seclabel">03 / das app-universum</p>
+  <h2>Der Beweis ist eine Liste, kein Pitch.</h2>
+  <p class="lead">Auszug aus der Registry (live aus dem Apps-Catalog generiert):</p>
+  <div class="reg">
+    <div class="row head"><span>app</span><span>branche</span><span>status</span></div>
+    {featured.map((app) => (
+      <div class="row">
+        <span class="nm">{app.name}</span>
+        <span class="br">{app.branche}</span>
+        <span class={`st${app.status !== "live" ? " wip" : ""}`}>{app.status}</span>
+      </div>
+    ))}
+    <div class="row faint-row">
+      <span class="nm">… +{remaining} weitere</span>
+      <span class="br">{branchen} branchen</span>
+      <span class="st faint">—</span>
+    </div>
+  </div>
+</section>
