@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import Hero from "../components/Hero.astro";
 import Section from "../components/Section.astro";
+import BuildLog from "../components/BuildLog.astro";
 ---
 <Base>
   <Hero />
@@ -9,6 +10,8 @@ import Section from "../components/Section.astro";
   <Section label="01 / die wette" title="Agentisches Bauen verschiebt die Ökonomie von Software." id="wette">
     <p class="lead">Die Frage ist nicht „kann KI Code schreiben". Die Frage ist, was möglich wird, wenn ein einzelner Mensch eine Flotte von Agenten orchestriert — über Recherche, Entwurf, Prüfung, Deploy und Betrieb hinweg. Kapitaleffizienz wird zur Architektur, nicht zum Versprechen.</p>
   </Section>
+
+  <BuildLog />
 
   <Section label="04 / ki-infrastruktur" title="Eine gemeinsame Maschine unter allem." id="infra">
     <ul class="facts">
