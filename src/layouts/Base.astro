@@ -1,0 +1,48 @@
+---
+import "../styles/tokens.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title = "fintutto — ein KI-Studio", description = "fintutto baut und betreibt ein Software-Universum — überwiegend agentisch. Studio-Ebene, nicht dritte Verkaufsfläche." } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <!-- Plausible Analytics (cookieless) -->
+  <script defer data-domain="fintutto.de" src="https://plausible.io/js/script.js"></script>
+</head>
+<body>
+
+<div class="top">
+  <div class="brand">fintutto<span class="cursor">_</span></div>
+  <nav>
+    <a href="#wette">die_wette</a>
+    <a href="#methode">methode</a>
+    <a href="#apps">apps</a>
+    <a href="#neuigkeiten">neuigkeiten</a>
+    <a href="#fragen">fragen</a>
+  </nav>
+</div>
+
+<div class="wrap">
+  <slot />
+
+  <footer>
+    <div>fintutto UG (haftungsbeschränkt) · Saal, Mecklenburg-Vorpommern</div>
+    <div>
+      kontakt: <a href="mailto:hello@fintutto.de">hello@fintutto.de</a>
+      · <a href="/impressum">impressum</a>
+      · <a href="/datenschutz">datenschutz</a>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>
