@@ -1,6 +1,29 @@
 ---
 import Base from "../layouts/Base.astro";
+import Hero from "../components/Hero.astro";
+import Section from "../components/Section.astro";
 ---
 <Base>
-  <h1>fintutto</h1>
+  <Hero />
+
+  <Section label="01 / die wette" title="Agentisches Bauen verschiebt die Ökonomie von Software." id="wette">
+    <p class="lead">Die Frage ist nicht „kann KI Code schreiben". Die Frage ist, was möglich wird, wenn ein einzelner Mensch eine Flotte von Agenten orchestriert — über Recherche, Entwurf, Prüfung, Deploy und Betrieb hinweg. Kapitaleffizienz wird zur Architektur, nicht zum Versprechen.</p>
+  </Section>
+
+  <Section label="04 / ki-infrastruktur" title="Eine gemeinsame Maschine unter allem." id="infra">
+    <ul class="facts">
+      <li><b>ki-service</b> — isolierter Edge-Service, alle Modell-Calls an einem Ort</li>
+      <li><b>signal</b> — zentrales Kommunikations-Nervensystem (Content · Leads · Events)</li>
+      <li><b>n8n + Claude</b> — Hybrid-Orchestrator: zuverlässige Verdrahtung + agentische Redaktion</li>
+      <li><b>supabase · vercel</b> — ein Daten- und Deploy-Fundament für alle Apps</li>
+    </ul>
+  </Section>
+
+  <Section label="05 / wer &amp; traktion" title="Solo, begleitet." id="wer">
+    <ul class="facts">
+      <li><b>Alexander Deibel</b> — Solo-Founder, fintutto UG (HRB 23214)</li>
+      <li>begleitet durch <b>Technologiezentrum Warnemünde</b> + RSI Wismar</li>
+      <li>~270k LOC in Produktion · 9 Branchen · ein Mensch</li>
+    </ul>
+  </Section>
 </Base>

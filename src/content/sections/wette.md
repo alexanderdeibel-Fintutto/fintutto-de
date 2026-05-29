@@ -1,0 +1,1 @@
+Die Frage ist nicht „kann KI Code schreiben". Die Frage ist, was möglich wird, wenn ein einzelner Mensch eine Flotte von Agenten orchestriert — über Recherche, Entwurf, Prüfung, Deploy und Betrieb hinweg. Kapitaleffizienz wird zur Architektur, nicht zum Versprechen.

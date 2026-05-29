@@ -1,0 +1,4 @@
+- **ki-service** — isolierter Edge-Service, alle Modell-Calls an einem Ort
+- **signal** — zentrales Kommunikations-Nervensystem (Content · Leads · Events)
+- **n8n + Claude** — Hybrid-Orchestrator: zuverlässige Verdrahtung + agentische Redaktion
+- **supabase · vercel** — ein Daten- und Deploy-Fundament für alle Apps

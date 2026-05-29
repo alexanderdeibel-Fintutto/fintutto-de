@@ -1,0 +1,3 @@
+- **Alexander Deibel** — Solo-Founder, fintutto UG (HRB 23214)
+- begleitet durch **Technologiezentrum Warnemünde** + RSI Wismar
+- ~270k LOC in Produktion · 9 Branchen · ein Mensch
