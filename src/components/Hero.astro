@@ -1,9 +1,10 @@
 ---
+import AskLine from "./AskLine.tsx";
 ---
 <header class="hero" id="fragen">
   <div class="kicker">// ein KI-Studio · keine Agentur, kein einzelnes Produkt</div>
   <h1>Eine Person. Eine agentische Pipeline.<br /><span class="c">&gt;</span> 50 Apps in Produktion.</h1>
   <p class="lead">fintutto baut und <span class="acc">betreibt</span> ein Software-Universum — überwiegend agentisch. Diese Seite bewirbt nichts. Frag sie einfach:</p>
 
-  <div id="ask-slot"><!-- Chat-Zeile: Task 5 --></div>
+  <AskLine client:load />
 </header>
