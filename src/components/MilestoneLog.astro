@@ -1,0 +1,22 @@
+---
+import milestones from "../content/milestones.json";
+
+const AMBER_PRODUCTS = new Set(["artguide", "firma"]);
+
+const sorted = [...milestones].sort((a, b) => b.date.localeCompare(a.date));
+---
+<section id="neuigkeiten">
+  <p class="seclabel">06 / neuigkeiten</p>
+  <h2>Ein Log, kein Newsroom.</h2>
+  <p class="lead">Alle Milestones &amp; Neuigkeiten quer über alle Produkte.</p>
+  <div class="log">
+    {sorted.map((e) => (
+      <div class="e">
+        <span class="d">{e.date}</span>
+        <span class={`p${AMBER_PRODUCTS.has(e.product) ? " amb" : ""}`}>{e.product}</span>
+        <span class="t">{e.milestone}</span>
+      </div>
+    ))}
+  </div>
+  <div class="log-note">// v1: kuratiertes Milestone-Log · ab P1 automatisch aus dem Blog gespeist</div>
+</section>
